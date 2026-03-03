@@ -26,7 +26,13 @@ console.log(francisco.age);
 
 
 //h
+Person.prototype.greet = () => {
+  console.log(`hello ${this.firstName} ${this.LastName}`);
+};
+
 joao.greet();
+francisco.greet();
 
 console.log(joao.__proto__);
+console.log(francisco.__proto__);
 

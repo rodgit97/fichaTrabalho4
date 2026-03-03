@@ -12,3 +12,6 @@ let maria =new Pessoa("maria","silva");
 
 joao.greet();
 maria.greet();
+
+console.log(joao.__proto__ == maria.__proto__);
+console.log(maria.__proto__);
